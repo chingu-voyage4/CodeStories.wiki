@@ -4,11 +4,11 @@ user: {
 	_id: ObjectId,
 	name: String,
 	avatar: ??url??,
-	bio: string,
+	bio: String,
 	social_links:['github', 'twitter', 'fb'],
-	website,
-	stories: array of ObjectIds referencing stories collection,
-	bookmarks: array of ObjectIds from stories collection,
+	website: String,
+	stories: [ObjectIds] // referencing stories collection,
+	bookmarks: [ObjectIds] // stories collection reference,
 	
 }
 ```
@@ -18,10 +18,10 @@ story: {
         _id: ObjectId,
 	title: String,
 	feature_img: ??url??,
-	content: string,
+	content: String,
         date: Date,
 	author: ObjectId of user,
-	tags: array of strings,
+	tags: [String],
         upvotes: Number
 }
 ```
