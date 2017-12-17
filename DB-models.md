@@ -1,5 +1,5 @@
 ### 1. Users collection
-
+```
 user: {
 	_id: ObjectId,
 	name: String,
@@ -11,9 +11,9 @@ user: {
 	bookmarks: array of ObjectIds from stories collection,
 	
 }
-
+```
 ### Stories Collection
-
+```
 story: {
         _id: ObjectId,
 	title: String,
@@ -24,3 +24,4 @@ story: {
 	tags: array of strings,
         upvotes: Number
 }
+```
